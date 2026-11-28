@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHawk — Real Black Friday Deals, Checked Nov 28, 2026</title>
+<meta name="description" content="DealHawk: 25 real Black Friday and Cyber Monday deals, each checked on Nov 28, 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23e8590c'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='bold' fill='white' text-anchor='middle'%3EDH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">DH</span>
+      <div>
+        <h1>DealHawk</h1>
+        <p class="tagline">Real Black Friday deals. Checked, not hyped.</p>
+      </div>
+    </div>
+    <p class="masthead-note">Black Friday 2026 &middot; Cyber Monday Nov 30</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="summary" id="summary" aria-label="Deal summary">
+    <div class="stat"><span class="stat-num" id="stat-deals">–</span><span class="stat-label">verified deals</span></div>
+    <div class="stat"><span class="stat-num" id="stat-stores">–</span><span class="stat-label">stores</span></div>
+    <div class="stat"><span class="stat-num" id="stat-savings">–</span><span class="stat-label">total savings</span></div>
+    <div class="stat"><span class="stat-num" id="stat-newlows">–</span><span class="stat-label">all-time lows</span></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search deals — try “OLED”, “AirPods”, “vacuum”…" autocomplete="off">
+    </label>
+    <div class="filter-row">
+      <label>Category
+        <select id="filter-category"></select>
+      </label>
+      <label>Store
+        <select id="filter-store"></select>
+      </label>
+      <label>Discount
+        <select id="filter-discount">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount %</option>
+          <option value="saving">Biggest saving $</option>
+          <option value="price">Lowest price</option>
+          <option value="newlow">New lows first</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="verdict-key" aria-label="What the verdicts mean">
+    <strong>Verdict key:</strong>
+    <span class="badge badge-newlow">NEW LOW</span> lowest price ever seen &nbsp;·&nbsp;
+    <span class="badge badge-strong">STRONG</span> a deep, genuine cut &nbsp;·&nbsp;
+    <span class="badge badge-good">GOOD</span> worth it — read the note first
+  </p>
+
+  <p class="result-count" id="result-count" role="status"></p>
+
+  <section class="deals" id="deals" aria-live="polite"></section>
+
+  <p class="empty" id="empty" hidden>No deals match that search. Try a different word, or clear a filter.</p>
+
+  <section class="method" aria-label="How deals are checked">
+    <h2>How we check a deal</h2>
+    <ol>
+      <li><strong>Read the price at the store.</strong> Every price here was read on <strong>Nov 28, 2026</strong> from the store's own product page, or from a deals source that names the store. The source is listed on each card.</li>
+      <li><strong>Check the usual price.</strong> A “usual price” is only trusted if the store or a price tracker shows the item actually sold at it. When a list price looks inflated, the card says so — see the Samsung 9100 PRO.</li>
+      <li><strong>Give an honest verdict.</strong> NEW LOW means the lowest price ever seen. STRONG means a deep, genuine cut. GOOD means worth it, with a catch in the note. No deal here is dressed up as a bargain it is not.</li>
+    </ol>
+    <p class="method-note">Prices can change or sell out during Black Friday week — always confirm the price at checkout before you buy. DealHawk is an independent finder and is not affiliated with Amazon, Best Buy, Target or Walmart.</p>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p>DealHawk — 25 deals checked Nov 28, 2026. Prices in US dollars. Store links open the product at its store.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
